@@ -1,0 +1,70 @@
+.contact-section {
+    background-color: #A67A5B;
+    color: white;
+ 
+    padding-left: 50px;
+    text-align: left;
+  }
+  
+  .contact-info {
+    margin-bottom: 20px;
+  }
+  
+  .contact-section h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    text-align: left;
+  }
+  
+  .contact-section .info h3{
+    text-align: left;
+  }
+  .contact-section p {
+    margin: 5px 0;
+    line-height: 2;
+  }
+
+  .contact-section .wr{
+    padding-top: 30px;
+    padding-bottom: 20px;
+   
+  }
+
+  .contact-section img{
+    width:20px;
+  }
+
+  .contact-section .info{
+    padding-top: 25px;
+  }
+  
+  .contact-section a {
+    color: white !important;
+    text-decoration: none;
+  }
+  .contact-section a:hover{
+    color: #efefef !important;
+  }
+  
+  .social-media {
+    margin-top: 20px;
+  }
+  
+  .social-media p {
+    margin: 20px 0;
+    font-size: 16px;
+  }
+  
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 40px;
+  }
+  
+  .social-icons a img {
+    width: 35px;
+    padding-top: 25px;
+  }
+  
